@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.formulario {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+  flex-wrap: wrap; /* Adicionado para quebrar linha em telas pequenas */
+}
+
+.formulario input,
+.formulario select {
+  /* Alvo específico para os inputs/selects do formulário */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex-grow: 1; /* Permite que eles cresçam para ocupar o espaço disponível */
+  min-width: 120px; /* Garante uma largura mínima para não ficarem minúsculos */
+}
+
+.formulario button {
+  padding: 8px;
+  border: 1px solid #ccc; /* Mantém a borda original */
+  border-radius: 4px;
+  background-color: #1abc9c;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background-color: #16a085;
+}
+
+/* Estilos para o filtro de prioridade */
+.filtro-secao {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filtro-secao select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Estilos para a lista de compras */
+ul {
+  list-style: none; /* Remove bolinhas da lista */
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Alinha o texto e botões nas pontas */
+  word-break: break-word; /* Quebra palavras longas para evitar estouro */
+}
+
+li button {
+  margin-left: 8px; /* Mantém o espaço entre o texto e os botões, e entre os botões */
+  display: inline-flex; /* Para alinhar o texto e os botões */
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px; /* Ajusta o padding dos botões de ação */
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* Estilos para o status de concluído */
+.concluido {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Estilos de Prioridade */
+.trabalho {
+  color: #e74c3c; /* Vermelho mais suave */
+  font-weight: bold;
+}
+
+.estudos {
+  color: #f39c12; /* Laranja */
+  font-weight: bold; /* Adicionado negrito para destaque */
+}
+
+.pessoal {
+  color: #27ae60; /* Verde */
+  font-weight: bold; /* Adicionado negrito para destaque */
+}

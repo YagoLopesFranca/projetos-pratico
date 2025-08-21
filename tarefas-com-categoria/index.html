@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Compras</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Controle de Tarefas com Categoria</h1>
+
+      <div class="formulario">
+        <input
+          type="text"
+          id="inputTarefas"
+          placeholder="Digite uma tarefa..."
+        />
+        <select id="selectCategoria">
+          <option value="">Selecione a categoria</option>
+          <option value="trabalho">Trabalho</option>
+          <option value="estudos">Estudos</option>
+          <option value="pessoal">Pessoal</option>
+        </select>
+        <button id="botaoAdicionar">Adicionar</button>
+      </div>
+
+      <div class="filtro-secao">
+        <label for="selectFiltroCategoria">Filtrar por Categoria:</label>
+        <select id="selectFiltroCategoria">
+          <option value="todos">Todas as Categorias</option>
+          <option value="trabalho">Trabalho</option>
+          <option value="estudos">Estudos</option>
+          <option value="pessoal">Pessoal</option>
+        </select>
+      </div>
+
+      <ul id="listaDeTarefas"></ul>
+      <!-- <p id="contador">Compras Concluída: X de Y</p> -->
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
